@@ -13,14 +13,16 @@ resume.html                        Résumé viewer (inline PDF + download)
 projects/
   turbofan-jet-engine.html         Case study 01
   inline-four-engine.html          Case study 02
-  planet-x.html                    Case study 03 — in progress
+  planet-x.html                    Case study 03 — NASA Space Apps 2026
   lawn-care.html                   Case study 04
 assets/
   css/site.css                     The whole design system
   js/site.js                       Mobile nav, scroll reveals, click-to-load 3D
   favicon.svg
+  img/spherex-star-gazing.jpg      Planet X screenshot (home card + case study)
   docs/cayden-clemmer-resume.pdf
   docs/google-ai-essentials-certificate.pdf
+  docs/nasa-space-apps-2026-certificate.pdf
 ```
 
 ## Design system

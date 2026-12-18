@@ -386,6 +386,13 @@ a:hover { color: var(--rust-deep); }
 
 .frame__art { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; padding: 12px; }
 .frame__art svg { width: 100%; height: auto; }
+.frame__art img { width: 100%; height: auto; display: block; }
+.frame__art--photo { padding: 0; }
+
+/* screenshot inside a case study */
+.shot { margin-top: 32px; }
+.shot img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+.shot figcaption { margin-top: 12px; font-size: 13.5px; line-height: 1.5; color: var(--ink-60); max-width: 68ch; }
 
 /* click-to-load 3D facade */
 .embed { position: relative; }

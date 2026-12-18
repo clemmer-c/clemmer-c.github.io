@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planet X — Cayden Clemmer</title>
-<meta name="description" content="NASA Space Apps 2026: a public web tool for browsing SPHEREx sky imagery and seeing how celestial objects move between passes. Team lead of three.">
+<meta name="description" content="NASA Space Apps 2026: SPHEREx Star Gazing, a live public web tool that flips through real NASA SPHEREx sky images so anyone can watch comets, asteroids and stars move. Team lead of three.">
 <meta name="author" content="Cayden Clemmer">
 <link rel="canonical" href="https://clemmer-c.github.io/projects/planet-x.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Planet X — Cayden Clemmer">
-<meta property="og:description" content="NASA Space Apps 2026: a public web tool for browsing SPHEREx sky imagery and seeing how celestial objects move between passes. Team lead of three.">
+<meta property="og:description" content="NASA Space Apps 2026: SPHEREx Star Gazing, a live public web tool that flips through real NASA SPHEREx sky images so anyone can watch comets, asteroids and stars move. Team lead of three.">
 <meta property="og:url" content="https://clemmer-c.github.io/projects/planet-x.html">
+<meta property="og:image" content="https://clemmer-c.github.io/assets/img/spherex-star-gazing.jpg">
 <meta name="theme-color" content="#EFE6D6">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,74 +45,33 @@
     <span class="mono mono--accent">Project 03 / 04</span>
     <span class="dash" aria-hidden="true"></span>
     <span class="mono">NASA Space Apps 2026</span>
-    <span class="status"><span class="status__dot"></span>Due 15 Nov 2026</span>
+    <span class="status"><span class="status__dot"></span>Submitted 15 Nov 2026</span>
   </div>
   <h1 class="display">Planet X</h1>
-  <p class="lede case-hero__lede">A public window on a sky that changes every six months — and the objects that give themselves away by moving.</p>
+  <p class="lede case-hero__lede">SPHEREx Star Gazing: a free public web tool that flips through real NASA space-telescope images of one patch of sky, so anyone can watch what moves.</p>
+  <div class="doc-actions">
+    <a class="btn btn--primary" href="https://spherex-star-gazing.onrender.com/" rel="noopener">Open the live tool</a>
+    <a class="btn btn--ghost" href="https://www.youtube.com/watch?v=Y6Zpd4_VsHU" rel="noopener">Watch the demo</a>
+    <a class="btn btn--ghost" href="https://www.spaceappschallenge.org/2026/find-a-team/project-quasar/" rel="noopener">Team page</a>
+  </div>
   <div class="meta-grid">
       <div><span class="mono">Role</span><span>Team lead of 3</span></div>
-      <div><span class="mono">Event</span><span>NASA Space Apps 2026</span></div>
-      <div><span class="mono">Submission</span><span>15 November 2026</span></div>
-      <div><span class="mono">Deliverable</span><span>Public web tool</span></div>
+      <div><span class="mono">Team</span><span>Project Quasar</span></div>
+      <div><span class="mono">Event</span><span>NASA Space Apps 2026 · Arlington, VA</span></div>
+      <div><span class="mono">Deliverable</span><span>Live public web tool</span></div>
   </div>
 </section>
 
 <section class="viewer">
   <div class="viewer__bar">
-    <span class="mono">[ Concept — epoch scrubber ]</span>
+    <span class="mono">[ Demo video — Project Quasar, NASA Space Apps 2026 ]</span>
+    <a class="mono" href="https://www.youtube.com/watch?v=Y6Zpd4_VsHU" rel="noopener">Open on YouTube ↗</a>
   </div>
     <div class="viewer__stage">
-      <svg viewBox="0 0 600 360" role="img" aria-label="Three sky-survey frames six months apart: fixed stars stay put while one tracked object shifts position between passes, above a strip of 102 near-infrared bands and a timeline scrubber">
-        <defs>
-          <pattern id="bandsCase" width="6" height="30" patternUnits="userSpaceOnUse">
-            <line x1="1.5" y1="0" x2="1.5" y2="30" stroke="#2E2013" stroke-opacity="0.38" stroke-width="2"/>
-          </pattern>
-        </defs>
-        <circle cx="34" cy="18" r="4" fill="#A8481F"/>
-        <text x="44" y="22" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#52402A">THIS PASS</text>
-        <circle cx="150" cy="18" r="3.4" fill="none" stroke="#A8481F" stroke-width="1.3" stroke-opacity="0.6"/>
-        <text x="160" y="22" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#52402A">EARLIER</text>
-        <circle cx="262" cy="18" r="2" fill="#52402A"/>
-        <text x="272" y="22" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" letter-spacing="1.2" fill="#52402A">FIXED STARS</text>
-        <g transform="translate(30,36)">
-          <rect x="0" y="0" width="170" height="170" fill="#EFE6D6" stroke="#2E2013" stroke-width="1.4"/>
-          <g fill="#52402A"><circle cx="22" cy="30" r="1.8"/><circle cx="58" cy="18" r="1.2"/><circle cx="96" cy="42" r="2.4"/><circle cx="134" cy="26" r="1.4"/><circle cx="38" cy="74" r="1.6"/><circle cx="112" cy="88" r="1.3"/><circle cx="150" cy="66" r="2"/><circle cx="28" cy="120" r="1.2"/><circle cx="72" cy="140" r="2.2"/><circle cx="126" cy="132" r="1.5"/><circle cx="152" cy="148" r="1.1"/></g>
-          <circle cx="48" cy="52" r="9" fill="none" stroke="#A8481F" stroke-width="1" stroke-opacity="0.5"/>
-          <circle cx="48" cy="52" r="4.5" fill="#A8481F"/>
-        </g>
-        <g transform="translate(210,36)">
-          <rect x="0" y="0" width="170" height="170" fill="#EFE6D6" stroke="#2E2013" stroke-width="1.4"/>
-          <g fill="#52402A"><circle cx="22" cy="30" r="1.8"/><circle cx="58" cy="18" r="1.2"/><circle cx="96" cy="42" r="2.4"/><circle cx="134" cy="26" r="1.4"/><circle cx="38" cy="74" r="1.6"/><circle cx="112" cy="88" r="1.3"/><circle cx="150" cy="66" r="2"/><circle cx="28" cy="120" r="1.2"/><circle cx="72" cy="140" r="2.2"/><circle cx="126" cy="132" r="1.5"/><circle cx="152" cy="148" r="1.1"/></g>
-          <line x1="48" y1="52" x2="78" y2="80" stroke="#A8481F" stroke-width="1.1" stroke-dasharray="3 4"/>
-          <circle cx="48" cy="52" r="3.4" fill="none" stroke="#A8481F" stroke-width="1.3" stroke-opacity="0.6"/>
-          <circle cx="78" cy="80" r="9" fill="none" stroke="#A8481F" stroke-width="1" stroke-opacity="0.5"/>
-          <circle cx="78" cy="80" r="4.5" fill="#A8481F"/>
-        </g>
-        <g transform="translate(390,36)">
-          <rect x="0" y="0" width="170" height="170" fill="#EFE6D6" stroke="#2E2013" stroke-width="1.4"/>
-          <g fill="#52402A"><circle cx="22" cy="30" r="1.8"/><circle cx="58" cy="18" r="1.2"/><circle cx="96" cy="42" r="2.4"/><circle cx="134" cy="26" r="1.4"/><circle cx="38" cy="74" r="1.6"/><circle cx="112" cy="88" r="1.3"/><circle cx="150" cy="66" r="2"/><circle cx="28" cy="120" r="1.2"/><circle cx="72" cy="140" r="2.2"/><circle cx="126" cy="132" r="1.5"/><circle cx="152" cy="148" r="1.1"/></g>
-          <path d="M48 52 L78 80 L108 110" fill="none" stroke="#A8481F" stroke-width="1.1" stroke-dasharray="3 4"/>
-          <circle cx="48" cy="52" r="3.4" fill="none" stroke="#A8481F" stroke-width="1.3" stroke-opacity="0.6"/>
-          <circle cx="78" cy="80" r="3.4" fill="none" stroke="#A8481F" stroke-width="1.3" stroke-opacity="0.6"/>
-          <circle cx="108" cy="110" r="9" fill="none" stroke="#A8481F" stroke-width="1" stroke-opacity="0.5"/>
-          <circle cx="108" cy="110" r="4.5" fill="#A8481F"/>
-        </g>
-        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" letter-spacing="1.3" fill="#6B5539">
-          <text x="115" y="226" text-anchor="middle">PASS 01 · +0 MO</text>
-          <text x="295" y="226" text-anchor="middle">PASS 02 · +6 MO</text>
-          <text x="475" y="226" text-anchor="middle">PASS 03 · +12 MO</text>
-        </g>
-        <rect x="30" y="248" width="530" height="28" fill="url(#bandsCase)" stroke="#2E2013" stroke-width="1.2"/>
-        <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" letter-spacing="1.4" fill="#52402A">
-          <text x="30" y="292">102 NEAR-INFRARED BANDS</text>
-          <text x="560" y="292" text-anchor="end">0.75 – 5.0 µm</text>
-        </g>
-        <line x1="30" y1="322" x2="560" y2="322" stroke="#D6C7AC" stroke-width="3" stroke-linecap="round"/>
-        <line x1="30" y1="322" x2="475" y2="322" stroke="#2E2013" stroke-width="3" stroke-linecap="round"/>
-        <g fill="#6B5539"><circle cx="115" cy="322" r="2.5"/><circle cx="295" cy="322" r="2.5"/></g>
-        <circle cx="475" cy="322" r="7.5" fill="#A8481F"/>
-        <text x="295" y="350" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" letter-spacing="1.6" fill="#6B5539">SCRUB THE TIMELINE — WATCH IT MOVE</text>
-      </svg>
+      <iframe title="Project Quasar — SPHEREx Star Gazing demo video"
+        data-src="https://www.youtube-nocookie.com/embed/Y6Zpd4_VsHU?rel=0"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
 </section>
 
@@ -121,8 +81,14 @@
     <h2 class="display">What it is</h2>
   </div>
   <div class="block__body">
-    <p>Since 2025, NASA&#x27;s SPHEREx mission has been mapping the entire sky every six months in 102 bands of near-infrared light, returning images of more than a billion objects. Comets, asteroids, stars, brown dwarfs and even new planets reveal themselves by shifting position between images.</p>
-    <p>The challenge is to make that visible to anyone. We are building a public-facing web tool that displays SPHEREx sky imagery and lets a visitor see, quickly and without a research account, how celestial objects move and change over time. I&#x27;m leading a team of three; our submission date is 15 November 2026.</p>
+    <p>Since 2025, NASA&#x27;s SPHEREx mission has been mapping the entire sky every six months in 102 bands of near-infrared light, returning images of more than a billion objects. Comets, asteroids, stars, brown dwarfs and even new planets reveal themselves by shifting position between images — but nobody can sift through all of that alone.</p>
+    <p>The challenge, &ldquo;Planet X and SPHEREx&rdquo;, asked for a public web tool that makes those changes easy for anyone to see. Our answer is SPHEREx Star Gazing. Pick a spot on the sky — click the map, type coordinates or a name like M42 — and it plays every SPHEREx image of that spot in time order, like the blink comparator Clyde Tombaugh used to find Pluto. Or pick a comet or asteroid (3I/ATLAS, Pluto, Neptune, Ceres, Eros, or type your own) and follow it across a year of images while the stars stay put.</p>
+    <p>Because SPHEREx sees 102 colours, the tool can also plot a spectrum for any star, brown dwarf, asteroid or comet, with markers for water, methane, ice, CO and CO₂ — on 3I/ATLAS it picks out the carbon dioxide gas around the comet.</p>
+    <figure class="shot">
+      <img src="../assets/img/spherex-star-gazing.jpg" width="1200" height="630" loading="lazy"
+        alt="SPHEREx Star Gazing: a real SPHEREx infrared image of a star field with the interstellar comet 3I/ATLAS circled, a 5 arcminute scale bar and a 6.15 arcsecond-per-pixel label, beside the site title">
+      <figcaption>The interstellar comet 3I/ATLAS in a real SPHEREx image, 14 December 2025. The ring follows the comet; the stars stay put.</figcaption>
+    </figure>
   </div>
 </section>
 <section class="build">
@@ -130,34 +96,34 @@
     <div class="build__head">
       <div>
         <span class="mono mono--accent">02 — The build</span>
-        <h2 class="display section-title" style="margin-top:20px">How I made it</h2>
+        <h2 class="display section-title" style="margin-top:20px">How we made it</h2>
       </div>
-      <p>Still in progress. This is the plan we are working to, and the part we are on.</p>
+      <p>Real SPHEREx data from NASA/IPAC&#x27;s infrared archive, a Python backend, a React front end — from first commit on 22 September to submission on 15 November.</p>
     </div>
     <ol class="steps">
       <li class="step">
         <span class="step__num">01</span>
-        <h3>Work out what actually moves</h3>
-        <p>Fixed stars hold position between passes; the interesting objects do not. Everything the tool does hangs off making that difference legible in the first few seconds someone looks at it.</p>
-        <span class="mono step__tag">Framing</span>
+        <h3>Get real data flowing</h3>
+        <p>A FastAPI backend finds every SPHEREx image of a spot, cuts out a small patch and turns the raw FITS into pictures. One brightness scale per sequence so frames don&#x27;t flicker, every cutout turned north-up because the telescope&#x27;s orientation changes between passes, and detector defects patched from the image flags.</p>
+        <span class="mono step__tag">Data pipeline</span>
       </li>
       <li class="step">
         <span class="step__num">02</span>
-        <h3>Get the imagery in and registered</h3>
-        <p>Pulling sky tiles for a given region across successive passes and aligning them so the same patch of sky lines up frame to frame. Without registration, everything looks like it moved.</p>
-        <span class="mono step__tag">In progress</span>
+        <h3>Track what moves</h3>
+        <p>Comets and asteroids are found with the archive&#x27;s moving-object search, checked against JPL Horizons to within 5&Prime; — less than one pixel. Follow the object, or hold one patch of sky still and watch it cross, with distance, brightness and motion for every frame.</p>
+        <span class="mono step__tag">Tracking</span>
       </li>
       <li class="step">
         <span class="step__num">03</span>
-        <h3>Make it scrub</h3>
-        <p>A timeline the visitor drags. Same patch of sky, pass by pass, so movement reads as movement rather than as two pictures you have to mentally subtract.</p>
+        <h3>Make changes jump out</h3>
+        <p>Frames are lined up on the stars to a fraction of a pixel. &ldquo;What changed&rdquo; subtracts the usual sky so only the movers are left, known asteroids and comets are labelled automatically, and any two dates can be blinked or swiped side by side.</p>
         <span class="mono step__tag">Interaction</span>
       </li>
       <li class="step step--final">
         <span class="step__num">04</span>
         <h3>Make it genuinely public</h3>
-        <p>No install, no account, no jargon wall. Someone who has never heard of SPHEREx should find something moving inside a minute.</p>
-        <span class="mono step__tag">The goal</span>
+        <p>No install, no account. A welcome screen and five-step tour, English and Spanish, keyboard shortcuts and screen-reader descriptions of motion. Any view can be shared as a link, GIF or video, and visitors can flag movers to a public discovery log.</p>
+        <span class="mono step__tag">Shipped</span>
       </li>
     </ol>
   </div>
@@ -169,21 +135,25 @@
     <h2 class="display">How it grew me</h2>
   </div>
   <div class="block__body">
-    <blockquote class="quote">I have built assemblies alone before. Splitting one build three ways is a different problem, and most of it is not technical.</blockquote>
-    <p>This is the first project where my job is not only to make the thing. Scoping it so three people can work in parallel, deciding what we cut when November gets close, and keeping everyone pointed at the same definition of done — that is the part I am actually learning from.</p>
-    <p>[WRITE ONE HONEST LINE HERE ONCE YOU SUBMIT — what surprised you, or what you&#x27;d do differently. That sentence will do more work than anything else on this page.]</p>
+    <blockquote class="quote">I had built assemblies alone before. Splitting one build three ways is a different problem, and most of it is not technical.</blockquote>
+    <p>This was the first project where my job was not only to make the thing. Scoping it so three people could work in parallel, deciding what to cut as November closed in, and keeping everyone pointed at the same definition of done — that is the part I learned the most from.</p>
+    <p>Two months out, we graded our own working build against the five Space Apps judging criteria and wrote down everything that would cost us points: band labels that oversold the science, slow first loads on free hosting, no onboarding, nothing a visitor could share. We worked through all nine items on that list before we submitted.</p>
+    <!-- TODO (Cayden): add one honest line here — what surprised you, or what you'd do differently. -->
   </div>
 </section>
 <section class="specs">
   <div class="wrap specs__inner reveal">
     <span class="mono">Specification</span>
     <dl>
-      <div><dt class="mono">Event</dt><dd>NASA Space Apps Challenge 2026</dd></div>
-      <div><dt class="mono">Challenge</dt><dd>Planet X</dd></div>
-      <div><dt class="mono">Team</dt><dd>3 — I&#x27;m leading</dd></div>
-      <div><dt class="mono">Data</dt><dd>NASA SPHEREx · 102 bands · 0.75–5.0 µm</dd></div>
-      <div><dt class="mono">Cadence</dt><dd>Full-sky map every 6 months</dd></div>
-      <div><dt class="mono">Submission</dt><dd>15 November 2026</dd></div>
+      <div><dt class="mono">Event</dt><dd>NASA Space Apps Challenge 2026 · Arlington, VA</dd></div>
+      <div><dt class="mono">Challenge</dt><dd>Planet X and SPHEREx</dd></div>
+      <div><dt class="mono">Team</dt><dd>Project Quasar · 3 — I led</dd></div>
+      <div><dt class="mono">Product</dt><dd><a href="https://spherex-star-gazing.onrender.com/" rel="noopener">SPHEREx Star Gazing</a></dd></div>
+      <div><dt class="mono">Data</dt><dd>NASA SPHEREx via NASA/IPAC IRSA · 102 bands · 0.75–5.0 µm</dd></div>
+      <div><dt class="mono">Stack</dt><dd>Python (FastAPI) · React + Vite · Aladin Lite · Docker</dd></div>
+      <div><dt class="mono">Languages</dt><dd>English · Spanish</dd></div>
+      <div><dt class="mono">Submitted</dt><dd>15 November 2026</dd></div>
+      <div><dt class="mono">Recognition</dt><dd>Galactic Problem Solver certificate · <a href="../assets/docs/nasa-space-apps-2026-certificate.pdf">PDF</a></dd></div>
     </dl>
   </div>
 </section>
@@ -227,7 +197,7 @@
     </div>
     <div class="footer__bottom">
       <span class="mono">© <span data-year>2026</span> Cayden Clemmer</span>
-      <span class="mono">Case study 03 of 04 · in progress</span>
+      <span class="mono">Case study 03 of 04</span>
     </div>
   </div>
 </footer>
