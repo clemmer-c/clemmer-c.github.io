@@ -12,8 +12,8 @@ resume.html                        Résumé viewer (inline PDF + download)
 404.html                           Not-found page
 projects/
   turbofan-jet-engine.html         Case study 01
-  inline-four-engine.html          Case study 02
-  planet-x.html                    Case study 03 — NASA Space Apps 2026
+  planet-x.html                    Case study 02 — NASA Space Apps 2026
+  inline-four-engine.html          Case study 03
   lawn-care.html                   Case study 04
 assets/
   css/site.css                     The whole design system
